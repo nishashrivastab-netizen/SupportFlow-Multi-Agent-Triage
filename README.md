@@ -1,9 +1,6 @@
 # 🤖 SupportFlow: Multi-Agent Customer Support Triage System
 
-![Python](https://shields.io)
-![CrewAI](https://shields.io)
-![Gemini](https://shields.io)
-![Status](https://shields.io)
+**Tech Stack:** `Python 3.10+` • `CrewAI` • `Google Gemini API` • `Google Colab` • **Status:** `Completed ✅`
 
 ---
 
@@ -32,11 +29,11 @@ My system processes a raw customer support ticket through **three specialized ag
 
 ---
 
-## 📈 Business Impact & Tech Stack
+## 📈 Business Impact & Key Takeaways
 
 * **Faster Triage:** Designed to cut manual ticket sorting time by **~40%**.
 * **Zero Customer-Facing Risk:** Guarantees **100% internal-only logging** for safe human review.
-* **Tech Stack:** Python, CrewAI, Google Gemini (`gemini-3.1-flash-lite`), Google Colab.
+* **Model Used:** Google Gemini (`gemini-3.1-flash-lite`) orchestrated via CrewAI.
 
 ---
 
@@ -52,4 +49,3 @@ My system processes a raw customer support ticket through **three specialized ag
 ## 📂 Project File
 
 * `SupportFlow_Multi_Agent_Triage.ipynb` – Complete Google Colab notebook with agent setup, context-chained tasks, and verified execution output.
-
