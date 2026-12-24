@@ -8,6 +8,15 @@
 
 In high-volume e-commerce operations, support teams spend nearly **40% of their time** manually reading, categorizing, and routing incoming customer tickets. I built **SupportFlow**, a sequential multi-agent AI workflow using **CrewAI** and **Google Gemini API**, to automate internal ticket triage without sending unverified replies directly to customers.
 
+
+## 🗺️ System Architecture (Workflow Diagram)
+
+```mermaid
+flowchart LR
+    A[📩 Raw Customer Ticket] --> B[🤖 Agent 1: Classifier\nCategory & Urgency]
+    B --> C[🔀 Agent 2: Router\nInternal Team & SLA]
+    C --> D[📋 Agent 3: Logger\nStructured Internal Record]
+    D --> E[✅ Internal Triage Log\nZero Customer Reply]
 ---
 
 ## ⚙️ How My Workflow Works
@@ -21,6 +30,19 @@ My system processes a raw customer support ticket through **three specialized ag
 | **3** | **Support Triage Logger** | Compiles a structured **Internal Triage Record** with a strict guardrail against customer-facing replies. |
 
 ---
+## 🧪 Sample Input & Verified Execution Output
+
+**Input Customer Ticket:**
+"My order #4829 was marked delivered yesterday, but I never received the package. The payment of ₹3,499 is already deducted, and I need this resolved urgently before my trip tomorrow."
+
+**Verified CrewAI Output:**
+<--- (<img width="1901" height="950" alt="Screenshot 2026-12-24 183447" src="https://github.com/user-attachments/assets/3fbb1ce8-c7c2-4fd2-b3ff-e1e13bd827f1" />
+) --->
+* **Ticket Summary:** Customer reported a missing package for a pre-paid order. Immediate investigation required as the customer is departing for travel within 24 hours.
+* **Category:** Delivery
+* **Urgency:** High
+* **Assigned Team:** Logistics Team
+* **SLA:** 2 Hours
 
 ## 🛠️ Challenges Faced & Solutions
 
